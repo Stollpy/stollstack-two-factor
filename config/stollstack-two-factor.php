@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 return [
 
+    'confirm' => true,
+
+    'confirm_password' => true,
+
     'exempt_routes' => [
         'profile',
         'logout',

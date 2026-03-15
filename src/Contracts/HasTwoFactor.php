@@ -8,5 +8,7 @@ interface HasTwoFactor
 {
     public function hasTwoFactorEnabled(): bool;
 
+    public function hasTwoFactorSecret(): bool;
+
     public function requiresTwoFactor(): bool;
 }

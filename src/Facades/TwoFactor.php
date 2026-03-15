@@ -12,6 +12,8 @@ use StollStack\Feature\TwoFactor\TwoFactorFeature;
  * @method static void deactivate()
  * @method static bool isActivated()
  * @method static string name()
+ * @method static bool confirmEnabled()
+ * @method static bool confirmPasswordEnabled()
  *
  * @see \StollStack\Feature\TwoFactor\TwoFactorFeature
  */
